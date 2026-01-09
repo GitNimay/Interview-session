@@ -1,0 +1,8 @@
+{
+  "name": "Interview Portal",
+  "description": "A futuristic, high-fidelity login interface for an AI interview portal.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
